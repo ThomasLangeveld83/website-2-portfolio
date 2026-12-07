@@ -104,5 +104,12 @@ hr {
 .section-top {
     display: flex;
     gap: 20px;
-    margin-left: 10px;
+    margin-left: 7px;
+}
+
+.projects{
+    padding: 10px;
+    border-style: groove;
+    border-color: white;
+    max-width: 304px;
 }
