@@ -111,5 +111,27 @@ hr {
     padding: 10px;
     border-style: groove;
     border-color: white;
-    max-width: 304px;
+    max-width: 300px;
+    max-height: auto;
+}
+
+
+.projects-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.projects-text-attachment {
+    display: flex;
+    border-style: groove;
+    border-color: white;
+    min-height: 150px;
+    align-items: center;
+    justify-items: center;
+}
+
+.p-margin{
+    margin-left: 8px;
 }
