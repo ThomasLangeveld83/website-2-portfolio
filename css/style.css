@@ -111,7 +111,14 @@ hr {
     border-style: groove;
     border-color: white;
     max-width: 300px;
-    max-height: auto;
+    max-height: 846px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.project-3-image{
+    margin-top: 30px;
+    
 }
 
 
@@ -147,4 +154,50 @@ hr {
 
 .margin-top {
     margin-top: 25px;
+}
+
+.contact-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-blocks{
+    display: flex;
+    flex-direction: row;
+    color: black;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    background-color: #e1b451;
+    padding: 10px;
+    border-radius: 20px;
+    min-width: 250px;
+    align-items: center;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+i{
+    color: rgb(61, 68, 68);
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.footer-text{
+    max-width: 600px;
+    gap: 50px;
+    display: flex;
+    flex-direction: row;
+    font-size: small;
 }
