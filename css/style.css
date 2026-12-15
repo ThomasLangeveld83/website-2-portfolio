@@ -52,7 +52,7 @@ section {
     padding: 2px;
 }
 
-#portfolio-title{
+#portfolio-title {
     color: #C9AD70;
 }
 
@@ -122,7 +122,7 @@ hr {
 
 }
 
-.container-projects{
+.container-projects {
     color: #C9AD70;
 }
 
@@ -210,11 +210,12 @@ footer {
 }
 
 @media (max-width: 500px) {
-    body{
+    body {
         max-width: 500px;
         width: 100%;
-        
+
     }
+
     .container-header {
         display: none;
     }
@@ -227,45 +228,45 @@ footer {
         display: flex;
         flex-direction: column;
         align-items: center;
-        
+
     }
 
-    .parting-piece{
+    .parting-piece {
         display: none;
     }
-    
+
     .about-container {
         flex-direction: column;
     }
-    
-    #erdtree-image{
+
+    #erdtree-image {
         max-width: 500px;
         max-height: 800px;
     }
 
-    .projects-blocks{
+    .projects-blocks {
         flex-direction: column;
     }
-    
-    .projects{
+
+    .projects {
         max-width: 500px;
     }
 
-    .projects-images{
+    .projects-images {
         min-width: 475px;
     }
 
-    .goals-container{
+    .goals-container {
         flex-direction: column;
     }
-    
+
     .contact-blocks {
         flex-direction: column;
         gap: 50px;
     }
 
-    footer{
-    gap: 50px;
+    footer {
+        gap: 50px;
     }
-    
+
 }
